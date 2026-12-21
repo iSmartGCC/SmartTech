@@ -1,421 +1,907 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Smart Tech Services SPC - Advanced Electronics & Digital Transformation</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iSmart | Smart Tech Services SPC — Engineering, Sourcing &amp; Digital Innovation</title>
+<meta name="description" content="Smart Tech Services SPC, Muscat, Oman: advanced electronics, industrial sourcing, IoT/RFID, RF & telecom, satellite initiatives, enterprise digital services and professional training. CR 1568459 · D-U-N-S 85-040-3286.">
+<link rel="canonical" href="https://ismartgcc.com/">
+<meta property="og:title" content="iSmart | Smart Tech Services SPC">
+<meta property="og:description" content="Complex technology. Clearly delivered. Engineering, sourcing and digital innovation from Muscat, Oman.">
+<meta property="og:url" content="https://ismartgcc.com/">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Smart Tech Services SPC","url":"https://ismartgcc.com/","email":"support@iSmartGCC.com","telephone":"+96879128777","address":{"@type":"PostalAddress","streetAddress":"#12, Down Town, 1, 3933 Way, A2392, Al Khuwayr South","addressLocality":"Muscat","addressCountry":"OM"},"identifier":[{"@type":"PropertyValue","name":"Commercial Registration","value":"1568459"},{"@type":"PropertyValue","name":"D-U-N-S","value":"85-040-3286"}]}
+</script>
+<style>
+:root{
+  --sand:#FAF7F1; --sand2:#F3EDE2; --card:#FFFFFF;
+  --teal:#0E5A6D; --teal2:#0A4655; --cyan:#1FA3A8;
+  --amber:#D9822B; --amber2:#C87A28; --amberlight:#FBE9D3;
+  --charcoal:#23201E; --charcoal2:#2E2A27;
+  --ink:#262320; --muted:#6B6358; --line:#E5DDD0;
+  --radius:18px; --maxw:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--sand);color:var(--ink);line-height:1.6}
+a{color:var(--teal);text-decoration:none}
+a:hover{color:var(--amber2)}
+img,svg{max-width:100%;height:auto}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--amber);color:#fff;padding:8px 14px;z-index:200}
+.skip:focus{left:10px;top:10px}
 
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            color: #333;
-        }
+/* ---------- Top bar & header ---------- */
+.topbar{background:var(--charcoal);color:#EDE6DA;font-size:.8rem}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;justify-content:space-between;padding-top:7px;padding-bottom:7px}
+.topbar a{color:#F4C57C}
+header.site{position:sticky;top:0;z-index:100;background:rgba(250,247,241,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.navbar{display:flex;align-items:center;gap:14px;padding:12px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-mark{width:44px;height:44px;flex:none}
+.brand-name{font-weight:800;font-size:1.35rem;letter-spacing:.5px;color:var(--teal)}
+.brand-name span{color:var(--amber2)}
+.brand-sub{font-size:.6rem;letter-spacing:2.2px;color:var(--muted);text-transform:uppercase;display:block;line-height:1}
+nav.main{margin-left:auto;display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+nav.main>a,nav.main .drop>button{background:none;border:0;font:inherit;font-size:.88rem;font-weight:600;color:var(--ink);padding:10px 12px;border-radius:10px;cursor:pointer}
+nav.main>a:hover,nav.main .drop>button:hover{background:var(--sand2);color:var(--teal)}
+.drop{position:relative}
+.drop-panel{display:none;position:absolute;top:100%;left:0;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 40px rgba(35,32,30,.12);min-width:230px;padding:8px;z-index:50}
+.drop.open .drop-panel{display:block}
+.drop-panel a{display:block;padding:9px 12px;border-radius:8px;font-size:.88rem;color:var(--ink)}
+.drop-panel a:hover{background:var(--amberlight);color:var(--amber2)}
+.drop-panel small{display:block;color:var(--muted);font-size:.72rem}
+.basket-btn{position:relative;background:var(--teal);color:#fff!important;font-weight:700}
+.basket-btn:hover{background:var(--teal2)}
+.basket-count{display:inline-block;background:var(--amber);color:#23201E;border-radius:999px;font-size:.72rem;font-weight:800;padding:1px 8px;margin-left:6px}
+.icon-btn{background:none;border:1px solid var(--line);border-radius:10px;padding:9px 11px;cursor:pointer;font-size:.95rem}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:1.1rem;cursor:pointer}
 
-        /* Header & Navigation */
-        header {
-            background: linear-gradient(135deg, #1e3a5f 0%, #2c5aa0 100%);
-            color: white;
-            padding: 1rem 0;
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-        }
+/* ---------- Search overlay ---------- */
+#searchOverlay{display:none;position:fixed;inset:0;background:rgba(35,32,30,.55);z-index:150;padding:80px 20px}
+#searchOverlay .box{max-width:640px;margin:0 auto;background:var(--card);border-radius:16px;padding:22px}
+#searchOverlay input{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;font-size:1rem}
+#searchResults{max-height:320px;overflow:auto;margin-top:10px}
+#searchResults a{display:block;padding:10px 8px;border-bottom:1px solid var(--sand2);font-size:.9rem}
+#searchResults small{color:var(--muted);display:block}
 
-        .header-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 1rem;
-        }
+/* ---------- Hero ---------- */
+.hero{background:linear-gradient(135deg,var(--charcoal) 0%,var(--charcoal2) 55%,#3A2E22 100%);color:#F5EFE6;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:64px}
+.hero .kicker{color:#F4C57C;font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+.hero h1{font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.15;margin:14px 0 16px;font-weight:800}
+.hero h1 em{font-style:normal;color:#F4C57C}
+.hero p.lead{color:#D8CFC2;font-size:1.05rem;max-width:34em}
+.hero .creds{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.hero .cred{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:8px 14px;font-size:.82rem}
+.hero .cred b{color:#F4C57C}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--amber);color:#23201E;font-weight:700;padding:13px 22px;border-radius:12px;font-size:.95rem;border:0;cursor:pointer}
+.btn:hover{background:#F4C57C;color:#23201E}
+.btn.ghost{background:transparent;color:#F5EFE6;border:1.5px solid rgba(255,255,255,.35)}
+.btn.ghost:hover{border-color:#F4C57C;color:#F4C57C}
+.btn.teal{background:var(--teal);color:#fff}
+.btn.teal:hover{background:var(--teal2)}
+.btn.small{padding:8px 14px;font-size:.82rem;border-radius:9px}
+.hero-art{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:18px}
+.hero-art svg{display:block;width:100%;border-radius:12px}
 
-        .logo {
-            font-size: 1.5rem;
-            font-weight: bold;
-            text-decoration: none;
-            color: white;
-        }
+/* ---------- Stats strip ---------- */
+.stats{background:var(--teal);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding-top:26px;padding-bottom:26px;text-align:center}
+.stats .num{font-size:1.9rem;font-weight:800;color:#F4C57C}
+.stats .lbl{font-size:.8rem;color:#CBE3E7;letter-spacing:.6px;text-transform:uppercase}
 
-        /* Navigation Menu */
-        nav {
-            display: flex;
-            gap: 2rem;
-        }
+/* ---------- Sections ---------- */
+section{padding:64px 0}
+section.alt{background:var(--sand2)}
+.kicker{color:var(--amber2);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+h2.title{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--teal);margin:8px 0 10px;font-weight:800}
+p.sub{color:var(--muted);max-width:56em;margin-bottom:30px}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            font-weight: 500;
-            transition: opacity 0.3s;
-        }
+.grid{display:grid;gap:18px}
+.grid.c3{grid-template-columns:repeat(3,1fr)}
+.grid.c4{grid-template-columns:repeat(4,1fr)}
+.grid.c2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:10px;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(35,32,30,.09)}
+.card h3{font-size:1.05rem;color:var(--teal)}
+.card p{font-size:.9rem;color:var(--muted)}
+.card .art{border-radius:12px;background:var(--sand);overflow:hidden}
+.card .links{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-top:8px}
+.card .links a{font-size:.84rem;font-weight:700}
+.badge{display:inline-block;background:var(--amberlight);color:var(--amber2);font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:999px;letter-spacing:.4px}
+.badge.teal{background:#DCEEF0;color:var(--teal)}
 
-        nav a:hover {
-            opacity: 0.8;
-        }
+/* Platforms */
+.platform{border-left:4px solid var(--amber)}
+.platform .ext{font-size:.8rem;color:var(--muted)}
 
-        /* Hamburger Menu - Hidden by default on desktop */
-        .menu-toggle {
-            display: none;
-            background: none;
-            border: none;
-            color: white;
-            font-size: 1.5rem;
-            cursor: pointer;
-            flex-direction: column;
-            gap: 0.4rem;
-        }
+/* Products */
+.product .pn{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--sand2);border-radius:8px;padding:3px 8px;font-size:.85rem;color:var(--teal2);font-weight:700}
+.product .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:10px}
 
-        .menu-toggle span {
-            width: 25px;
-            height: 3px;
-            background: white;
-            display: block;
-            transition: 0.3s;
-        }
+/* Categories */
+.catfilter{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+.catfilter input{flex:1;min-width:220px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:.95rem;background:#fff}
+.catfilter select{padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:.95rem;background:#fff;max-width:100%}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:.9rem}
+.cat b{color:var(--teal)}
+.cat small{display:block;color:var(--muted);font-size:.78rem;margin-top:4px}
 
-        /* MOBILE RESPONSIVE - CRITICAL FIX */
-        @media (max-width: 768px) {
-            /* Hide hamburger on load - DEFAULT STATE */
-            .menu-toggle {
-                display: flex;
-            }
+/* iDigital / XADAR feature blocks */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px}
+.feature h3{color:var(--teal);font-size:1.35rem;margin-bottom:10px}
+.feature ul{margin:12px 0 16px 18px;color:var(--muted);font-size:.92rem}
+.feature ul li{margin-bottom:6px}
+.module-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:var(--sand2);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:.76rem;font-weight:600;color:var(--teal2)}
 
-            /* Navigation hidden by default on mobile */
-            nav {
-                position: absolute;
-                top: 60px;
-                left: 0;
-                right: 0;
-                background: #1e3a5f;
-                flex-direction: column;
-                gap: 0;
-                padding: 1rem 0;
-                display: none; /* HIDDEN BY DEFAULT */
-                max-height: calc(100vh - 60px);
-                overflow-y: auto;
-            }
+/* Apps */
+.app{text-align:center}
+.app .icon{width:52px;height:52px;margin:0 auto 10px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:var(--teal);color:#fff;font-weight:800;font-size:1.1rem}
+.app:nth-child(2n) .icon{background:var(--amber2)}
+.app b{display:block;color:var(--teal)}
+.app small{color:var(--muted);font-size:.78rem}
 
-            /* Show nav only when active class is applied */
-            nav.active {
-                display: flex;
-            }
+/* Compliance table */
+.comp-table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.comp-table th,.comp-table td{padding:13px 16px;text-align:left;font-size:.9rem;border-bottom:1px solid var(--sand2)}
+.comp-table th{background:var(--teal);color:#fff;font-size:.8rem;letter-spacing:.6px;text-transform:uppercase}
+.comp-table tr:last-child td{border-bottom:0}
+.comp-table td:first-child{font-weight:700;color:var(--teal2);white-space:nowrap}
+.note{background:var(--amberlight);border-left:4px solid var(--amber);border-radius:0 12px 12px 0;padding:14px 18px;font-size:.86rem;color:#5C4322;margin-top:16px}
 
-            nav a {
-                padding: 1rem 1.5rem;
-                border-bottom: 1px solid rgba(255,255,255,0.1);
-            }
+/* Sources */
+details.sources{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px}
+details.sources summary{cursor:pointer;font-weight:700;color:var(--teal)}
+details.sources ul{margin:14px 0 4px 18px;font-size:.88rem;color:var(--muted)}
+details.sources li{margin-bottom:6px}
 
-            nav a:hover {
-                background: rgba(255,255,255,0.1);
-            }
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.contact-info .row{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line)}
+.contact-info .row:last-child{border-bottom:0}
+.contact-info .ic{width:40px;height:40px;flex:none;border-radius:10px;background:var(--amberlight);display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+.contact-info b{display:block;color:var(--teal)}
+.contact-info small{color:var(--muted)}
+form.enq{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:grid;gap:14px}
+form.enq label{font-size:.82rem;font-weight:700;color:var(--teal2)}
+form.enq input,form.enq textarea,form.enq select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:9px;font:inherit;font-size:.92rem;background:#fff}
+form.enq textarea{min-height:110px;resize:vertical}
+.form-actions{display:flex;flex-wrap:wrap;gap:10px}
+.form-hint{font-size:.78rem;color:var(--muted)}
 
-            .header-container {
-                justify-content: space-between;
-            }
+/* Basket drawer */
+#basketDrawer{position:fixed;top:0;right:-380px;width:360px;max-width:92vw;height:100%;background:var(--card);border-left:1px solid var(--line);box-shadow:-10px 0 40px rgba(0,0,0,.12);z-index:160;transition:right .25s ease;display:flex;flex-direction:column}
+#basketDrawer.open{right:0}
+#basketDrawer .head{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--line)}
+#basketDrawer .head b{color:var(--teal)}
+#basketItems{flex:1;overflow:auto;padding:14px 20px}
+#basketItems .item{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--sand2);font-size:.88rem}
+#basketItems .item button{background:none;border:0;color:var(--amber2);cursor:pointer;font-weight:700}
+#basketDrawer .foot{padding:16px 20px;border-top:1px solid var(--line);display:grid;gap:8px}
+.empty{color:var(--muted);font-size:.86rem;text-align:center;padding:30px 0}
 
-            /* Hamburger animation when active */
-            .menu-toggle.active span:nth-child(1) {
-                transform: rotate(45deg) translate(10px, 10px);
-            }
+/* Footer */
+footer{background:var(--charcoal);color:#CFC6B8;padding:54px 0 26px;font-size:.88rem}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:30px;margin-bottom:34px}
+footer h4{color:#F4C57C;font-size:.85rem;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:14px}
+footer a{color:#CFC6B8}
+footer a:hover{color:#F4C57C}
+footer ul{list-style:none}
+footer ul li{margin-bottom:8px}
+footer .fine{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-size:.76rem;color:#9A917F;display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between}
 
-            .menu-toggle.active span:nth-child(2) {
-                opacity: 0;
-            }
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--teal);color:#fff;padding:12px 22px;border-radius:12px;font-size:.88rem;opacity:0;transition:all .3s ease;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1}
 
-            .menu-toggle.active span:nth-child(3) {
-                transform: rotate(-45deg) translate(7px, -7px);
-            }
-        }
-
-        /* Main Content */
-        main {
-            margin-top: 70px;
-        }
-
-        .hero {
-            background: linear-gradient(135deg, #1e3a5f 0%, #2c5aa0 100%);
-            color: white;
-            padding: 4rem 1rem;
-            text-align: center;
-        }
-
-        .hero h1 {
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .hero p {
-            font-size: 1.2rem;
-            margin-bottom: 2rem;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 2rem 1rem;
-        }
-
-        .section {
-            margin: 3rem 0;
-        }
-
-        .section h2 {
-            font-size: 2rem;
-            color: #1e3a5f;
-            margin-bottom: 2rem;
-            border-bottom: 3px solid #2c9cde;
-            padding-bottom: 1rem;
-            display: inline-block;
-        }
-
-        .content-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-top: 2rem;
-        }
-
-        .card {
-            background: white;
-            border: 1px solid #e0e0e0;
-            border-radius: 8px;
-            padding: 2rem;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
-        }
-
-        .card h3 {
-            color: #1e3a5f;
-            margin-bottom: 1rem;
-        }
-
-        footer {
-            background: #1e3a5f;
-            color: white;
-            padding: 3rem 1rem;
-            margin-top: 4rem;
-            text-align: center;
-        }
-
-        footer h3 {
-            margin-bottom: 1rem;
-        }
-
-        .contact-info {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            margin: 2rem 0;
-        }
-
-        .contact-item {
-            text-align: left;
-        }
-
-        @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 1.8rem;
-            }
-
-            .section h2 {
-                font-size: 1.5rem;
-            }
-        }
-    </style>
+@media(max-width:960px){
+  .grid.c4{grid-template-columns:repeat(2,1fr)}
+  .grid.c3{grid-template-columns:repeat(2,1fr)}
+  .hero .wrap{grid-template-columns:1fr;padding-top:44px;padding-bottom:44px}
+  .feature{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .stats .wrap{grid-template-columns:repeat(2,1fr);gap:14px}
+  footer .cols{grid-template-columns:1fr 1fr}
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--sand);border-bottom:1px solid var(--line);padding:10px 20px 18px;flex-direction:column;align-items:stretch}
+  nav.main.open{display:flex}
+  .drop-panel{position:static;box-shadow:none;border:0;background:transparent;padding:4px 0 4px 12px}
+  header.site{position:relative}
+  .burger{display:block}
+}
+@media(max-width:560px){
+  .grid.c4,.grid.c3,.grid.c2{grid-template-columns:1fr}
+  .stats .wrap{grid-template-columns:repeat(2,1fr)}
+  footer .cols{grid-template-columns:1fr}
+}
+</style>
 </head>
 <body>
-    <!-- Header & Navigation -->
-    <header>
-        <div class="header-container">
-            <a href="#" class="logo">🚀 Smart Tech Services</a>
-            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <nav id="navMenu">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#products">Products</a>
-                <a href="#services">Services</a>
-                <a href="#portfolio">Portfolio</a>
-                <a href="#location">Location</a>
-                <a href="#contact">Contact</a>
-            </nav>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Muscat, Sultanate of Oman · CR 1568459 · D-U-N-S&reg; 85-040-3286</span>
+    <span>
+      <a href="tel:+96879128777">+968 7912 8777</a> ·
+      <a href="https://wa.me/96879128777" target="_blank" rel="noopener">WhatsApp</a> ·
+      <a href="mailto:support@iSmartGCC.com">support@iSmartGCC.com</a>
+    </span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <div class="navbar">
+      <a class="brand" href="#top" aria-label="iSmart home">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="12" fill="#0E5A6D"/><path d="M14 32c5-2 6-12 10-12s5 12 10 12" fill="none" stroke="#F4C57C" stroke-width="3.4" stroke-linecap="round"/><circle cx="24" cy="14" r="3.4" fill="#F4C57C"/></svg>
+        <span><span class="brand-name">i<span>Smart</span></span><span class="brand-sub">Smart Tech Services SPC</span></span>
+      </a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">&#9776;</button>
+      <nav class="main" id="mainNav">
+        <div class="drop">
+          <button type="button" aria-haspopup="true">Solutions &#9662;</button>
+          <div class="drop-panel">
+            <a href="#solutions">Core capabilities<small>Engineering, sourcing, IoT, telecom</small></a>
+            <a href="#enterprise">Enterprise digital services<small>Support, analytics, security, cloud, training</small></a>
+            <a href="#satellite">Satellite &amp; CubeSat initiatives<small>R&amp;D and educational space engineering</small></a>
+          </div>
         </div>
-    </header>
+        <div class="drop">
+          <button type="button" aria-haspopup="true">Platforms &#9662;</button>
+          <div class="drop-panel">
+            <a href="#platforms">Platform ecosystem<small>iSmart Work, iDigital, XADAR &amp; more</small></a>
+            <a href="#idigital">iDigital<small>27 services · 7 families · EN + AR</small></a>
+            <a href="#xadar">XADAR<small>Infrastructure perception platform</small></a>
+          </div>
+        </div>
+        <div class="drop">
+          <button type="button" aria-haspopup="true">Resources &#9662;</button>
+          <div class="drop-panel">
+            <a href="#products">Featured sourcing<small>Parts with manufacturer datasheets</small></a>
+            <a href="#categories">Industrial categories<small>Including power &amp; utility materials</small></a>
+            <a href="#sources">Sources &amp; documents<small>Datasheets and platform references</small></a>
+          </div>
+        </div>
+        <a href="#compliance">Compliance</a>
+        <a href="#contact">Contact</a>
+        <button class="icon-btn" id="searchBtn" aria-label="Search site">&#128269;</button>
+        <button class="basket-btn btn small" id="basketBtn" type="button">Enquiry Basket <span class="basket-count" id="basketCount">0</span></button>
+      </nav>
+    </div>
+  </div>
+</header>
 
-    <!-- Hero Section -->
-    <main>
-        <section class="hero" id="home">
-            <h1>Smart Tech Services SPC</h1>
-            <p>Advanced Electronics, Digital Transformation, Mobile Applications & Innovative Solutions</p>
-            <p><strong>D-U-N-S® Registered | Oman</strong></p>
-        </section>
+<div id="searchOverlay" role="dialog" aria-label="Site search">
+  <div class="box">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+      <b style="color:var(--teal)">Search this site</b>
+      <button class="icon-btn" id="searchClose" aria-label="Close search">&times;</button>
+    </div>
+    <input type="search" id="searchInput" placeholder="Search capabilities, platforms, parts, credentials&hellip;" autocomplete="off">
+    <div id="searchResults"></div>
+  </div>
+</div>
 
-        <!-- About Section -->
-        <section class="container section" id="about">
-            <h2>About Smart Tech Services</h2>
-            <p>Smart Tech Services SPC is an innovation-focused technology company based in Oman. We develop advanced digital products, conduct cutting-edge research and development, and deliver practical technology solutions for businesses, educational institutions, and communities.</p>
-            <p>Our expertise spans multiple domains: advanced electronics, AI-powered applications, IoT solutions, satellite systems, and digital transformation initiatives. We combine software engineering, hardware innovation, data analytics, and user-centric design to address real-world challenges.</p>
-        </section>
+<main id="main">
 
-        <!-- Services Section -->
-        <section class="container section" id="services">
-            <h2>Our Services</h2>
-            <div class="content-grid">
-                <div class="card">
-                    <h3>🛰️ Satellite Systems</h3>
-                    <p>Satellite systems, CubeSat constellations, GeoLocator, and educational initiatives in space engineering.</p>
-                </div>
-                <div class="card">
-                    <h3>🤖 Advanced Research</h3>
-                    <p>Advanced research in AI, robotics, computer vision, emerging technologies, and cutting-edge innovation.</p>
-                </div>
-                <div class="card">
-                    <h3>📱 Smart Applications</h3>
-                    <p>Smart applications: iMedico, iCloset, iPCare, iTherapy, iConnect, and more on major app stores.</p>
-                </div>
-                <div class="card">
-                    <h3>🔌 IoT Solutions</h3>
-                    <p>Design and implementation of RFID systems, IoT devices, sensor technology, and smart solutions.</p>
-                </div>
-                <div class="card">
-                    <h3>💼 Consulting</h3>
-                    <p>Solution design, systems integration, technology consulting, vendor partnerships, and support.</p>
-                </div>
-                <div class="card">
-                    <h3>🔄 Digital Transformation</h3>
-                    <p>Digital transformation across multiple industries with proven implementation methodologies.</p>
-                </div>
-            </div>
-        </section>
+<!-- HERO -->
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Smart Tech Services SPC · Muscat, Oman</div>
+      <h1>Complex technology.<br><em>Clearly delivered.</em></h1>
+      <p class="lead">Engineering support, independent industrial sourcing, IoT and RF systems, enterprise digital services and applied research — one accountable Omani technology partner for businesses, educational institutions and communities across the GCC.</p>
+      <div class="creds">
+        <span class="cred">Commercial Registration <b>1568459</b></span>
+        <span class="cred">D-U-N-S&reg; <b>85-040-3286</b></span>
+        <span class="cred">TRA Import Authorization <b>IA001037</b></span>
+      </div>
+      <div class="cta-row">
+        <a class="btn" href="https://wa.me/96879128777?text=Hello%20iSmart%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">Start a project enquiry &rarr;</a>
+        <a class="btn ghost" href="#solutions">Explore capabilities</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-label="Illustration: integrated engineering platform">
+      <svg viewBox="0 0 520 340" role="img" aria-label="Illustrative diagram of connected industrial, telecom and digital systems">
+        <defs>
+          <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E5A6D"/><stop offset="1" stop-color="#123B47"/></linearGradient>
+        </defs>
+        <rect width="520" height="340" rx="12" fill="url(#hg)"/>
+        <g stroke="#2E6E7E" stroke-width="1">
+          <path d="M0 85h520M0 170h520M0 255h520M130 0v340M260 0v340M390 0v340"/>
+        </g>
+        <g fill="none" stroke="#F4C57C" stroke-width="2.4" stroke-linecap="round">
+          <path d="M130 170 C 190 170 200 85 260 85"/><path d="M260 85 C 320 85 330 170 390 170"/>
+          <path d="M130 170 C 190 170 200 255 260 255"/><path d="M260 255 C 320 255 330 170 390 170"/>
+        </g>
+        <g font-family="Segoe UI,Arial,sans-serif" font-size="12" fill="#CBE3E7" text-anchor="middle">
+          <rect x="78" y="140" width="104" height="60" rx="10" fill="#12434F" stroke="#F4C57C" stroke-width="1.6"/>
+          <text x="130" y="166" fill="#F4C57C" font-weight="700">AUTOMATION</text><text x="130" y="184">PLC · control · I/O</text>
+          <rect x="208" y="55" width="104" height="60" rx="10" fill="#12434F" stroke="#F4C57C" stroke-width="1.6"/>
+          <text x="260" y="81" fill="#F4C57C" font-weight="700">RF / TELECOM</text><text x="260" y="99">SFP · antennas · links</text>
+          <rect x="208" y="225" width="104" height="60" rx="10" fill="#12434F" stroke="#F4C57C" stroke-width="1.6"/>
+          <text x="260" y="251" fill="#F4C57C" font-weight="700">IOT / RFID</text><text x="260" y="269">Sensors · telemetry</text>
+          <rect x="338" y="140" width="104" height="60" rx="10" fill="#12434F" stroke="#F4C57C" stroke-width="1.6"/>
+          <text x="390" y="166" fill="#F4C57C" font-weight="700">DIGITAL CLOUD</text><text x="390" y="184">Software · analytics</text>
+          <circle cx="260" cy="170" r="26" fill="#D9822B"/>
+          <text x="260" y="175" fill="#23201E" font-weight="800" font-size="13">iSmart</text>
+        </g>
+      </svg>
+      <p style="color:#9FB6BC;font-size:.72rem;margin-top:10px;text-align:center">Indicative capability diagram — component illustrations on this page are symbolic, not catalogue photographs.</p>
+    </div>
+  </div>
+</div>
 
-        <!-- Products Section -->
-        <section class="container section" id="products">
-            <h2>Our Products & Solutions</h2>
-            <div class="content-grid">
-                <div class="card">
-                    <h3>24/7 Technical Support</h3>
-                    <p>24/7 technical assistance and ongoing maintenance for all our solutions and implementations.</p>
-                </div>
-                <div class="card">
-                    <h3>Advanced Analytics</h3>
-                    <p>Advanced analytics and insights to drive informed business decisions and optimize operations.</p>
-                </div>
-                <div class="card">
-                    <h3>Security Solutions</h3>
-                    <p>Comprehensive security solutions protecting your digital assets from emerging threats.</p>
-                </div>
-                <div class="card">
-                    <h3>Cloud Services</h3>
-                    <p>Scalable cloud infrastructure and services tailored to your business requirements.</p>
-                </div>
-                <div class="card">
-                    <h3>Training Programs</h3>
-                    <p>Professional training programs and skill development for your team and organization.</p>
-                </div>
-                <div class="card">
-                    <h3>Custom Solutions</h3>
-                    <p>Bespoke software and hardware solutions designed specifically for your business needs.</p>
-                </div>
-            </div>
-        </section>
+<!-- STATS -->
+<div class="stats">
+  <div class="wrap">
+    <div><div class="num">08</div><div class="lbl">Core capabilities</div></div>
+    <div><div class="num">08</div><div class="lbl">Connected platforms</div></div>
+    <div><div class="num">27</div><div class="lbl">iDigital services roadmap</div></div>
+    <div><div class="num">05</div><div class="lbl">Published smart applications</div></div>
+  </div>
+</div>
 
-        <!-- Credentials Section -->
-        <section class="container section" id="portfolio">
-            <h2>Our Credentials</h2>
-            <div class="card">
-                <p>Our company holds a comprehensive <strong>D-U-N-S® registration</strong>, confirming our credibility and commitment to professional business standards recognized globally by Dun & Bradstreet.</p>
-                <p style="margin-top: 1rem;"><strong>DUNS Number:</strong> 85-040-3286</p>
-                <p><strong>Business Registration:</strong> 1568459</p>
-                <p><strong>Valid:</strong> December 5, 2025 – December 4, 2028</p>
-            </div>
-        </section>
+<!-- SOLUTIONS -->
+<section id="solutions">
+  <div class="wrap">
+    <div class="kicker">What we do</div>
+    <h2 class="title">Core capabilities</h2>
+    <p class="sub">Practical engineering disciplines, delivered with documented sourcing and honest technical framing. Exact models, availability and compliance scope are always confirmed in the written quotation.</p>
+    <div class="grid c4">
+      <article class="card">
+        <span class="badge">Engineering</span>
+        <h3>Engineering &amp; Procurement</h3>
+        <p>Specification review, BoQ development, vendor-neutral part selection and documented multi-brand sourcing for industrial projects.</p>
+        <div class="links"><a href="#contact">Request BoQ support &rarr;</a></div>
+      </article>
+      <article class="card">
+        <span class="badge">Industrial</span>
+        <h3>Automation &amp; Industrial Supply</h3>
+        <p>PLCs, I/O slices, industrial power supplies, signal isolators, drives and control-panel components sourced against exact part references.</p>
+        <div class="links"><a href="#products">Featured parts &rarr;</a></div>
+      </article>
+      <article class="card">
+        <span class="badge">Telecom</span>
+        <h3>RF &amp; Telecom Infrastructure</h3>
+        <p>RF connectors and coax assemblies, antennas, SFP/SFP+ optical transceivers, industrial switches, firewalls and structured network hardware.</p>
+        <div class="links"><a href="https://fccc.shop" target="_blank" rel="noopener">FCCC Shop &rarr;</a></div>
+      </article>
+      <article class="card">
+        <span class="badge">Connected</span>
+        <h3>IoT &amp; RFID Systems</h3>
+        <p>Design and implementation of RFID identification, sensor networks, smart devices and telemetry integrated into your existing systems.</p>
+        <div class="links"><a href="#contact">Discuss an IoT scope &rarr;</a></div>
+      </article>
+      <article class="card">
+        <span class="badge teal">Enterprise</span>
+        <h3>Enterprise Digital Services</h3>
+        <p>Custom enterprise software, systems integration, advanced analytics, security solutions and scalable cloud services.</p>
+        <div class="links"><a href="#enterprise">Service details &rarr;</a></div>
+      </article>
+      <article class="card">
+        <span class="badge teal">Space R&amp;D</span>
+        <h3>Satellite &amp; CubeSat Initiatives</h3>
+        <p>CubeSat concepts, GeoLocator tracking ideas and educational space-engineering programmes — framed honestly as research and learning initiatives.</p>
+        <div class="links"><a href="#satellite">Programme framing &rarr;</a></div>
+      </article>
+      <article class="card">
+        <span class="badge teal">Skills</span>
+        <h3>Professional Training</h3>
+        <p>Structured technical training and skill development for teams, with programmes aligned to Omani institutes and industry needs.</p>
+        <div class="links"><a href="https://ismart.courses" target="_blank" rel="noopener">iSmart Courses &rarr;</a></div>
+      </article>
+      <article class="card">
+        <span class="badge teal">Custom</span>
+        <h3>Custom Software &amp; Hardware</h3>
+        <p>Bespoke software and hardware solutions designed specifically for your business requirements, from prototype to deployment.</p>
+        <div class="links"><a href="#contact">Start a build brief &rarr;</a></div>
+      </article>
+    </div>
+  </div>
+</section>
 
-        <!-- Location Section -->
-        <section class="container section" id="location">
-            <h2>Our Location</h2>
-            <div class="card">
-                <p><strong>Address:</strong> #12, Down Town, 1, 3933 Way, A2392, Al Khuwayr South, Muscat, Oman</p>
-                <p style="margin-top: 1rem;"><strong>Mobile & WhatsApp:</strong> +968 7912 8777</p>
-                <p><strong>Email:</strong> support@iSmartGCC.com</p>
-            </div>
-        </section>
+<!-- PLATFORMS -->
+<section class="alt" id="platforms">
+  <div class="wrap">
+    <div class="kicker">The platform ecosystem</div>
+    <h2 class="title">Eight connected platforms</h2>
+    <p class="sub">Specialist platforms under the iSmart family — each focused on one discipline, all backed by Smart Tech Services SPC in Muscat.</p>
+    <div class="grid c4">
+      <article class="card platform"><h3>iSmart GCC</h3><p>Corporate home: engineering, sourcing, applications and digital transformation.</p><div class="links"><a href="#top">This site</a><a class="ext" href="https://ismartgcc.com" target="_blank" rel="noopener">ismartgcc.com &#8599;</a></div></article>
+      <article class="card platform"><h3>iSmart Work</h3><p>Engineering services, BoQ consulting and project delivery support.</p><div class="links"><a href="#solutions">Engineering</a><a class="ext" href="https://ismart.work" target="_blank" rel="noopener">ismart.work &#8599;</a></div></article>
+      <article class="card platform"><h3>iSmart Design</h3><p>Hazardous-area and industrial design services with compliance-aware documentation.</p><div class="links"><a href="#solutions">Design scope</a><a class="ext" href="https://ismart.design" target="_blank" rel="noopener">ismart.design &#8599;</a></div></article>
+      <article class="card platform"><h3>iAutomation</h3><p>Industrial automation components, control systems and integration support.</p><div class="links"><a href="#products">Automation parts</a><a class="ext" href="https://iautomation.tech" target="_blank" rel="noopener">iautomation.tech &#8599;</a></div></article>
+      <article class="card platform"><h3>FCCC Shop</h3><p>RF, fibre and telecom connectivity hardware: connectors, antennas, transceivers.</p><div class="links"><a href="#categories">Telecom categories</a><a class="ext" href="https://fccc.shop" target="_blank" rel="noopener">fccc.shop &#8599;</a></div></article>
+      <article class="card platform"><h3>iSmart Courses</h3><p>Professional technical training programmes and institutional skill development.</p><div class="links"><a href="#enterprise">Training services</a><a class="ext" href="https://ismart.courses" target="_blank" rel="noopener">ismart.courses &#8599;</a></div></article>
+      <article class="card platform"><h3>iDigital</h3><p>One trusted GCC services platform: 27 connected services, one identity, EN + AR.</p><div class="links"><a href="#idigital">iDigital overview</a><a class="ext" href="https://idigital.digital" target="_blank" rel="noopener">idigital.digital &#8599;</a></div></article>
+      <article class="card platform"><h3>XADAR</h3><p>Infrastructure perception: radar-led sensing with LiDAR-informed, optional vision.</p><div class="links"><a href="#xadar">XADAR overview</a><a class="ext" href="https://xadar.org" target="_blank" rel="noopener">xadar.org &#8599;</a></div></article>
+    </div>
+  </div>
+</section>
 
-        <!-- Contact Section -->
-        <section class="container section" id="contact">
-            <h2>Get In Touch</h2>
-            <p>Have a question or want to discuss a project? Contact us and we'll get back to you within 24 hours.</p>
-            <div class="contact-info">
-                <div class="contact-item">
-                    <h3>📱 Mobile & WhatsApp</h3>
-                    <p>+968 7912 8777</p>
-                </div>
-                <div class="contact-item">
-                    <h3>📧 Email</h3>
-                    <p>support@iSmartGCC.com</p>
-                </div>
-                <div class="contact-item">
-                    <h3>📍 Address</h3>
-                    <p>#12, Down Town, 1, 3933 Way, A2392, Al Khuwayr South, Muscat, Oman</p>
-                </div>
-            </div>
-        </section>
-    </main>
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="wrap">
+    <div class="kicker">Find the right starting point</div>
+    <h2 class="title">Featured sourcing references</h2>
+    <p class="sub">Representative industrial parts we source against exact manufacturer references. Add items to your enquiry basket, then send the list in one message. Illustrations are indicative; the datasheet governs.</p>
+    <div class="grid c3">
+      <article class="card product" data-search="B&R X20XC0292 compact controller PLC automation X20">
+        <span class="badge">Automation · Controller</span>
+        <h3>B&amp;R <span class="pn">X20XC0292</span></h3>
+        <p>X20 compact controller family reference for machine automation projects. Configuration, memory option and availability confirmed per quotation.</p>
+        <div class="actions">
+          <button class="btn small add-basket" data-part="B&R X20XC0292 — X20 compact controller">+ Add to enquiry</button>
+          <a class="btn small ghost" style="color:var(--teal);border-color:var(--line)" href="https://www.br-automation.com/en/?redirectTarget=download&download=10000052113" target="_blank" rel="noopener">Manufacturer datasheet &#8599;</a>
+        </div>
+      </article>
+      <article class="card product" data-search="Mean Well DDR-30L-24 DIN rail DC-DC converter power supply 30W">
+        <span class="badge">Power · DIN rail</span>
+        <h3>Mean Well <span class="pn">DDR-30L-24</span></h3>
+        <p>30&nbsp;W DIN-rail DC-DC converter (DDR-30 series) for control cabinets and industrial panels. Exact variant and quantity priced per enquiry.</p>
+        <div class="actions">
+          <button class="btn small add-basket" data-part="Mean Well DDR-30L-24 — 30 W DIN-rail DC-DC converter">+ Add to enquiry</button>
+          <a class="btn small ghost" style="color:var(--teal);border-color:var(--line)" href="https://www.meanwell.com/Upload/PDF/DDR-30/DDR-30-SPEC.PDF" target="_blank" rel="noopener">Manufacturer datasheet &#8599;</a>
+        </div>
+      </article>
+      <article class="card product" data-search="Acromag 633T-0500 signal isolator transmitter 4-wire DC current input">
+        <span class="badge">Instrumentation · Isolation</span>
+        <h3>Acromag <span class="pn">633T-0500</span></h3>
+        <p>Multi-channel 4-wire DC-current input isolator/transmitter (631T/632T/633T family) for signal integrity between field and control systems.</p>
+        <div class="actions">
+          <button class="btn small add-basket" data-part="Acromag 633T-0500 — 4-wire DC-current isolator/transmitter">+ Add to enquiry</button>
+          <a class="btn small ghost" style="color:var(--teal);border-color:var(--line)" href="https://www.acromag.com/wp-content/uploads/2019/06/Acromag-631T_632T_633T_4-Wire-DC-Current-Input-Isolated-Transmitters.pdf" target="_blank" rel="noopener">Manufacturer datasheet &#8599;</a>
+        </div>
+      </article>
+    </div>
+    <div class="note">Need a part that is not listed? Send your BOM or part number list — we source independently across multiple manufacturers and reply with availability, lead time and documentation. <a href="#contact"><b>Submit a BOM for quotation &rarr;</b></a></div>
+  </div>
+</section>
 
-    <!-- Footer -->
-    <footer>
-        <h3>Smart Tech Services SPC</h3>
-        <p><strong>🏢 Registration:</strong> Business Reg: 1568459 | DUNS: 85-040-3286</p>
-        <p style="margin-top: 1rem; opacity: 0.8;">&copy; 2025 Smart Tech Services SPC. All rights reserved.</p>
-    </footer>
+<!-- CATEGORIES -->
+<section class="alt" id="categories">
+  <div class="wrap">
+    <div class="kicker">Sourcing coverage</div>
+    <h2 class="title">Industrial &amp; utility categories</h2>
+    <p class="sub">The categories below represent sourcing scope, not stocked inventory. Every quotation confirms exact specification, documentation and origin.</p>
+    <div class="catfilter">
+      <input type="search" id="catSearch" placeholder="Filter categories&hellip;" aria-label="Filter categories">
+      <select id="catGroup" aria-label="All represented categories">
+        <option value="">All represented categories</option>
+        <option value="automation">Automation &amp; control</option>
+        <option value="telecom">RF, telecom &amp; networking</option>
+        <option value="power">Power &amp; utility materials</option>
+        <option value="digital">Digital &amp; software</option>
+      </select>
+    </div>
+    <div class="grid c4" id="catGrid">
+      <div class="cat" data-group="automation" data-search="plc controllers i/o"><b>PLC &amp; control systems</b><small>Controllers, I/O slices, CPUs</small></div>
+      <div class="cat" data-group="automation" data-search="hmi industrial pcs panels"><b>HMIs &amp; industrial PCs</b><small>Panels, box PCs, displays</small></div>
+      <div class="cat" data-group="automation" data-search="sensors encoders proximity"><b>Sensors &amp; instrumentation</b><small>Proximity, encoders, transmitters</small></div>
+      <div class="cat" data-group="automation" data-search="safety relays emergency stop"><b>Safety systems</b><small>Safety relays, interlocks, e-stops</small></div>
+      <div class="cat" data-group="automation" data-search="cnc robot motion drives"><b>CNC, robotics &amp; motion</b><small>Drives, motors, robot spares</small></div>
+      <div class="cat" data-group="telecom" data-search="rf connectors coax sma"><b>RF connectors &amp; coax</b><small>SMA, RP-SMA, N, BNC assemblies</small></div>
+      <div class="cat" data-group="telecom" data-search="antennas wifi lte"><b>Antennas &amp; wireless</b><small>Wi-Fi, LTE, IoT antennas</small></div>
+      <div class="cat" data-group="telecom" data-search="sfp transceivers fibre optical"><b>SFP / SFP+ transceivers</b><small>Optical modules, patch cords</small></div>
+      <div class="cat" data-group="telecom" data-search="industrial switches firewalls routers"><b>Industrial networking</b><small>Switches, firewalls, routers</small></div>
+      <div class="cat" data-group="power" data-search="power supplies din rail dc dc"><b>Industrial power supplies</b><small>DIN-rail, DC-DC, UPS</small></div>
+      <div class="cat" data-group="power" data-search="power transmission substation transformer utility"><b>Power &amp; utility materials</b><small>Transmission, substation &amp; transformer materials</small></div>
+      <div class="cat" data-group="digital" data-search="iot rfid tags readers"><b>IoT &amp; RFID hardware</b><small>13.56 MHz tags, readers, gateways</small></div>
+      <div class="cat" data-group="digital" data-search="cloud data software platforms"><b>Cloud &amp; data platforms</b><small>Hosting, analytics, integration</small></div>
+      <div class="cat" data-group="digital" data-search="software custom applications licensing"><b>Software &amp; applications</b><small>Custom builds, licensing, apps</small></div>
+      <div class="cat" data-group="automation" data-search="cable panel enclosure accessories"><b>Panel &amp; installation</b><small>Cable, enclosures, terminals</small></div>
+      <div class="cat" data-group="power" data-search="earthing lightning surge protection"><b>Earthing &amp; surge protection</b><small>SPDs, earthing materials</small></div>
+    </div>
+    <p id="catCount" style="margin-top:14px;font-size:.82rem;color:var(--muted)">16 categories shown</p>
+  </div>
+</section>
 
-    <script>
-        // MOBILE MENU FIX - Critical JavaScript
-        const menuToggle = document.getElementById('menuToggle');
-        const navMenu = document.getElementById('navMenu');
+<!-- ENTERPRISE -->
+<section id="enterprise">
+  <div class="wrap">
+    <div class="kicker">Enterprise digital services</div>
+    <h2 class="title">Run, secure and improve your operations</h2>
+    <p class="sub">Digital transformation delivered with proven implementation methodologies across multiple industries — consulting, integration and long-term support from one accountable partner.</p>
+    <div class="grid c3">
+      <article class="card"><h3>24/7 Technical Support</h3><p>Round-the-clock technical assistance and ongoing maintenance for delivered solutions, scoped by service-level agreement.</p></article>
+      <article class="card"><h3>Advanced Analytics</h3><p>Analytics and operational insight that turn your data into informed decisions and measurable improvements.</p></article>
+      <article class="card"><h3>Security Solutions</h3><p>Comprehensive security for digital assets — network firewalls, access control and hardening against emerging threats.</p></article>
+      <article class="card"><h3>Cloud Services</h3><p>Scalable cloud infrastructure and services tailored to business requirements, with regional data-residency awareness.</p></article>
+      <article class="card"><h3>Training Programs</h3><p>Professional training and skill development for your team, delivered with Omani institutes and industry partners.</p></article>
+      <article class="card"><h3>Consulting &amp; Integration</h3><p>Solution design, systems integration, technology consulting and vendor partnerships — from assessment to handover.</p></article>
+    </div>
+  </div>
+</section>
 
-        // Initialize: Ensure menu is CLOSED on page load
-        navMenu.classList.remove('active');
-        menuToggle.classList.remove('active');
+<!-- IDIGITAL -->
+<section class="alt" id="idigital">
+  <div class="wrap">
+    <div class="feature">
+      <div>
+        <div class="kicker">iDigital · An iSmart GCC company</div>
+        <h3>Everyday life, one trusted platform.</h3>
+        <p style="color:var(--muted);font-size:.95rem">Book verified home and care providers, pay safely, protect your health and manage your identity. 27 connected services, one iDigital account, in English and Arabic.</p>
+        <ul>
+          <li><b>One identity.</b> A single biometric verification via a licensed provider unlocks iWork, iHome, iCare, iMed, iHealth and iGo.</li>
+          <li><b>Arabic-first AI.</b> The Food Allergy Assistant reads Arabic and English ingredient labels that barcode-only apps cannot.</li>
+          <li><b>Built for the region.</b> GCC providers and GCC data-residency for regulated identity and payment data.</li>
+          <li><b>Honest about limits.</b> Health tools are non-diagnostic; payments and identity run through licensed partners.</li>
+        </ul>
+        <div class="module-chips">
+          <span class="chip">Events &amp; Networking · 1</span>
+          <span class="chip">Compliance &amp; Reporting · 2</span>
+          <span class="chip">Marketplace &amp; Booking · 5</span>
+          <span class="chip">Lifestyle, Learning &amp; Creators · 6</span>
+          <span class="chip">Identity &amp; Money · 4</span>
+          <span class="chip">Health &amp; Food Safety · 3</span>
+          <span class="chip">Mobility &amp; Smart Places · 6</span>
+        </div>
+        <div class="cta-row"><a class="btn teal" href="https://idigital.digital" target="_blank" rel="noopener">Explore idigital.digital &#8599;</a></div>
+      </div>
+      <div>
+        <svg viewBox="0 0 460 320" role="img" aria-label="Illustrative diagram of the iDigital platform families around one verified identity">
+          <rect width="460" height="320" rx="14" fill="#0E5A6D"/>
+          <circle cx="230" cy="160" r="46" fill="#D9822B"/>
+          <text x="230" y="156" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" font-weight="800" fill="#23201E">iID</text>
+          <text x="230" y="172" text-anchor="middle" font-family="Segoe UI,Arial" font-size="9.5" fill="#23201E">verified once</text>
+          <g font-family="Segoe UI,Arial" font-size="11" fill="#DCEEF0" text-anchor="middle">
+            <g stroke="#F4C57C" stroke-width="1.6"><path d="M230 114V64M286 138l38-26M286 182l38 26M230 206v50M174 182l-38 26M174 138l-38-26"/></g>
+            <rect x="185" y="28" width="90" height="34" rx="9" fill="#12434F"/><text x="230" y="49">iPay · wallet</text>
+            <rect x="330" y="82" width="104" height="34" rx="9" fill="#12434F"/><text x="382" y="103">iWork · iHome</text>
+            <rect x="330" y="204" width="104" height="34" rx="9" fill="#12434F"/><text x="382" y="225">iMed · iHealth</text>
+            <rect x="185" y="258" width="90" height="34" rx="9" fill="#12434F"/><text x="230" y="279">iGo · parking</text>
+            <rect x="26" y="204" width="104" height="34" rx="9" fill="#12434F"/><text x="78" y="225">iCare · iCreate</text>
+            <rect x="26" y="82" width="104" height="34" rx="9" fill="#12434F"/><text x="78" y="103">iGreen · ESG</text>
+          </g>
+        </svg>
+        <p style="color:var(--muted);font-size:.72rem;margin-top:10px;text-align:center">Indicative architecture sketch — service stages vary by module; details at idigital.digital.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-        // Toggle menu on hamburger click
-        menuToggle.addEventListener('click', () => {
-            navMenu.classList.toggle('active');
-            menuToggle.classList.toggle('active');
-        });
+<!-- XADAR -->
+<section id="xadar">
+  <div class="wrap">
+    <div class="feature">
+      <div>
+        <svg viewBox="0 0 460 320" role="img" aria-label="Illustrative radar and LiDAR perception diagram">
+          <rect width="460" height="320" rx="14" fill="#23201E"/>
+          <g fill="none" stroke="#3E5B63" stroke-width="1"><circle cx="120" cy="200" r="40"/><circle cx="120" cy="200" r="80"/><circle cx="120" cy="200" r="120"/></g>
+          <path d="M120 200 L218 122 A120 120 0 0 1 236 188 Z" fill="#D9822B" opacity=".85"/>
+          <circle cx="120" cy="200" r="10" fill="#F4C57C"/>
+          <g font-family="Segoe UI,Arial" font-size="11" fill="#EDE6DA">
+            <rect x="280" y="70" width="150" height="46" rx="9" fill="#2E2A27" stroke="#F4C57C"/><text x="294" y="90" fill="#F4C57C" font-weight="700">EDGE NODE</text><text x="294" y="106" font-size="10">radar · LiDAR · optional vision</text>
+            <rect x="280" y="140" width="150" height="46" rx="9" fill="#2E2A27" stroke="#F4C57C"/><text x="294" y="160" fill="#F4C57C" font-weight="700">LOCAL MODEL</text><text x="294" y="176" font-size="10">tracks · velocity · zone events</text>
+            <rect x="280" y="210" width="150" height="46" rx="9" fill="#2E2A27" stroke="#F4C57C"/><text x="294" y="230" fill="#F4C57C" font-weight="700">INTEGRATION</text><text x="294" y="246" font-size="10">MQTT · REST · ONVIF · PTP</text>
+          </g>
+          <text x="20" y="300" font-family="Segoe UI,Arial" font-size="10" fill="#8DA7AD">Indicative sensing geometry — not a measured performance claim.</text>
+        </svg>
+      </div>
+      <div>
+        <div class="kicker">XADAR · Infrastructure perception</div>
+        <h3>Make infrastructure perceptive.</h3>
+        <p style="color:var(--muted);font-size:.95rem">A perception platform that turns radar, LiDAR and optional vision into structured, decision-ready understanding of physical environments — from a single compact node to coordinated site-scale perception.</p>
+        <ul>
+          <li><b>Understand motion.</b> Radar measures range and relative velocity directly and keeps working in darkness and glare.</li>
+          <li><b>Understand space.</b> Directional LiDAR confirms range precisely; each modality is matched to the geometry question it answers.</li>
+          <li><b>Deliver useful outputs.</b> Structured object tracks, uncertainty, zone events and aggregate analytics — not raw streams alone.</li>
+          <li><b>Integrates cleanly.</b> JSON object tracks, MQTT event streams, REST API, ONVIF metadata and PTP / IEEE 1588 timing over standard PoE.</li>
+        </ul>
+        <div class="module-chips"><span class="chip">3 sensing modalities</span><span class="chip">5+1 product tiers</span><span class="chip">4 hardware formats</span><span class="chip">1 shared software platform</span></div>
+        <div class="cta-row"><a class="btn teal" href="https://xadar.org" target="_blank" rel="noopener">Discuss a pilot deployment &#8599;</a></div>
+        <p class="form-hint" style="margin-top:10px">Performance claims are limited to the configuration and conditions actually validated. Privacy assessment is deployment-specific.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-        // Close menu when a link is clicked
-        const navLinks = navMenu.querySelectorAll('a');
-        navLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                navMenu.classList.remove('active');
-                menuToggle.classList.remove('active');
-            });
-        });
+<!-- SATELLITE -->
+<section class="alt" id="satellite">
+  <div class="wrap">
+    <div class="kicker">Research &amp; education</div>
+    <h2 class="title">Satellite &amp; CubeSat initiatives</h2>
+    <p class="sub">Space-engineering work at Smart Tech Services is presented honestly: CubeSat system concepts, GeoLocator tracking ideas and educational initiatives that build regional capability — not claims of operational constellations.</p>
+    <div class="grid c3">
+      <article class="card"><h3>CubeSat Concepts</h3><p>Structured study of CubeSat buses, payloads and ground segments, developed as research and learning programmes with academic partners.</p></article>
+      <article class="card"><h3>GeoLocator</h3><p>Concept-stage asset geolocation work combining GNSS, IoT telemetry and mapping — scoped per pilot with clear success criteria.</p></article>
+      <article class="card"><h3>Advanced Research</h3><p>Applied research in AI, robotics and computer vision feeding the wider platform ecosystem, including the XADAR perception programme.</p></article>
+    </div>
+  </div>
+</section>
 
-        // Close menu when clicking outside
-        document.addEventListener('click', (e) => {
-            if (!e.target.closest('header')) {
-                navMenu.classList.remove('active');
-                menuToggle.classList.remove('active');
-            }
-        });
-    </script>
+<!-- APPS -->
+<section id="applications">
+  <div class="wrap">
+    <div class="kicker">Smart applications</div>
+    <h2 class="title">Published mobile applications</h2>
+    <p class="sub">Five Smart Tech Services applications, available on major app stores. Availability and feature scope vary by release.</p>
+    <div class="grid c4" style="grid-template-columns:repeat(5,1fr)">
+      <div class="card app"><div class="icon">iM</div><b>iMedico</b><small>Health support</small></div>
+      <div class="card app"><div class="icon">iC</div><b>iCloset</b><small>Wardrobe &amp; lifestyle</small></div>
+      <div class="card app"><div class="icon">iP</div><b>iPCare</b><small>Device care</small></div>
+      <div class="card app"><div class="icon">iT</div><b>iTherapy</b><small>Wellbeing</small></div>
+      <div class="card app"><div class="icon">iX</div><b>iConnect</b><small>Communication</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPLIANCE -->
+<section class="alt" id="compliance">
+  <div class="wrap">
+    <div class="kicker">Quality &amp; compliance</div>
+    <h2 class="title">Corporate credentials</h2>
+    <p class="sub">Registration data for vendor onboarding and procurement review. Copies of certificates are provided with formal vendor onboarding documentation.</p>
+    <table class="comp-table">
+      <thead><tr><th>Credential</th><th>Reference</th><th>Status / scope</th></tr></thead>
+      <tbody>
+        <tr><td>Commercial Registration</td><td>1568459</td><td>Registered in the Sultanate of Oman — Smart Tech Services SPC</td></tr>
+        <tr><td>D-U-N-S&reg;</td><td>85-040-3286</td><td>Dun &amp; Bradstreet registered · valid December 5, 2025 – December 4, 2028</td></tr>
+        <tr><td>VAT Registration</td><td>VATIN OM1100499818</td><td>Registered Oman VAT taxpayer; current certificate copy provided upon formal vendor onboarding</td></tr>
+        <tr><td>Tax Card</td><td>160270326</td><td>Oman Tax Authority record; copy available on request</td></tr>
+        <tr><td>TRA Import Authorization</td><td>IA001037</td><td>Telecommunications Regulatory Authority import authorization; equipment scope confirmed per shipment</td></tr>
+        <tr><td>Registered Office</td><td colspan="2">#12, Down Town, 1, 3933 Way, A2392, Al Khuwayr South, Muscat, Oman</td></tr>
+      </tbody>
+    </table>
+    <div class="note">Independent multi-brand sourcing. Manufacturer certifications, exact-model datasheets and project-specific compliance documentation are matched to the offered configuration and provided with the applicable quotation. D-U-N-S&reg; registration is a business-identity credential, not a product certification.</div>
+
+    <div style="margin-top:26px">
+      <details class="sources" id="sources">
+        <summary>Sources &amp; technical documents</summary>
+        <ul>
+          <li>Smart Tech Services corporate site — <a href="https://ismartgcc.com/" target="_blank" rel="noopener">ismartgcc.com</a></li>
+          <li>B&amp;R X20XC02xx data sheet — <a href="https://www.br-automation.com/en/?redirectTarget=download&download=10000052113" target="_blank" rel="noopener">br-automation.com</a></li>
+          <li>Mean Well DDR-30 series specification (PDF) — <a href="https://www.meanwell.com/Upload/PDF/DDR-30/DDR-30-SPEC.PDF" target="_blank" rel="noopener">meanwell.com</a></li>
+          <li>Acromag 631T/632T/633T isolators data sheet (PDF) — <a href="https://www.acromag.com/wp-content/uploads/2019/06/Acromag-631T_632T_633T_4-Wire-DC-Current-Input-Isolated-Transmitters.pdf" target="_blank" rel="noopener">acromag.com</a></li>
+          <li>iDigital platform — <a href="https://idigital.digital/" target="_blank" rel="noopener">idigital.digital</a></li>
+          <li>XADAR infrastructure perception — <a href="https://xadar.org/" target="_blank" rel="noopener">xadar.org</a></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="kicker">Get in touch</div>
+    <h2 class="title">Start a project enquiry</h2>
+    <p class="sub">Send a BOM, a part number, or a project brief. We reply within 24 hours on working days — usually much faster on WhatsApp.</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="row"><div class="ic">&#128241;</div><div><b>Mobile &amp; WhatsApp</b><a href="tel:+96879128777">+968 7912 8777</a> · <a href="https://wa.me/96879128777" target="_blank" rel="noopener">Open WhatsApp chat</a><br><small>Fastest route for quotations and availability checks</small></div></div>
+        <div class="row"><div class="ic">&#9993;</div><div><b>General &amp; technical support</b><a href="mailto:support@iSmartGCC.com">support@iSmartGCC.com</a><br><small>Enquiries, documentation and after-sales support</small></div></div>
+        <div class="row"><div class="ic">&#128231;</div><div><b>Executive / direct enquiries</b><a href="mailto:borhani@iSmartGCC.com">borhani@iSmartGCC.com</a><br><small>Partnerships, programmes and direct commercial matters</small></div></div>
+        <div class="row"><div class="ic">&#128205;</div><div><b>Registered office</b>#12, Down Town, 1, 3933 Way, A2392,<br>Al Khuwayr South, Muscat, Oman<br><small>Business Reg: 1568459 · DUNS: 85-040-3286</small></div></div>
+      </div>
+      <form class="enq" id="enqForm">
+        <div>
+          <label for="fName">Name / Company</label>
+          <input id="fName" name="name" type="text" required autocomplete="organization">
+        </div>
+        <div>
+          <label for="fEmail">Your email</label>
+          <input id="fEmail" name="email" type="email" required autocomplete="email">
+        </div>
+        <div>
+          <label for="fTopic">Topic</label>
+          <select id="fTopic" name="topic">
+            <option>Product / part quotation (BOM)</option>
+            <option>Engineering or BoQ consulting</option>
+            <option>IoT / RFID project</option>
+            <option>RF &amp; telecom infrastructure</option>
+            <option>Enterprise software / digital transformation</option>
+            <option>iDigital platform</option>
+            <option>XADAR pilot</option>
+            <option>Training programmes</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div>
+          <label for="fMsg">Message / part numbers</label>
+          <textarea id="fMsg" name="message" required placeholder="e.g. 5 × B&R X20XC0292, delivery to Muscat — please quote availability and lead time."></textarea>
+        </div>
+        <div class="form-actions">
+          <button class="btn" type="submit" data-channel="email">Send by email</button>
+          <button class="btn teal" type="submit" data-channel="whatsapp">Send via WhatsApp</button>
+        </div>
+        <p class="form-hint">Submitting opens a pre-formatted enquiry in your email app or WhatsApp — nothing is stored on a server. No third-party advertising trackers or cookies are used on this portal.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- BASKET DRAWER -->
+<aside id="basketDrawer" aria-label="Enquiry basket">
+  <div class="head"><b>Enquiry basket</b><button class="icon-btn" id="basketClose" aria-label="Close basket">&times;</button></div>
+  <div id="basketItems"><p class="empty">Your enquiry list is empty.<br>Add parts from “Featured sourcing references”.</p></div>
+  <div class="foot">
+    <button class="btn small" id="basketEmail">Email this list</button>
+    <button class="btn small teal" id="basketWhats">Send list via WhatsApp</button>
+    <button class="btn small ghost" style="color:var(--amber2);border-color:var(--line)" id="basketClear">Clear list</button>
+  </div>
+</aside>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Smart Tech Services SPC</h4>
+        <p>An innovation-focused technology company based in Oman — advanced electronics, AI-powered applications, IoT solutions, satellite initiatives and digital transformation, combining software engineering, hardware innovation, data analytics and user-centric design.</p>
+        <p style="margin-top:12px;font-size:.78rem;color:#9A917F">Product illustrations are indicative; exact models and specifications are confirmed per quotation.</p>
+      </div>
+      <div>
+        <h4>Solutions</h4>
+        <ul>
+          <li><a href="#solutions">Core capabilities</a></li>
+          <li><a href="#enterprise">Enterprise services</a></li>
+          <li><a href="#satellite">Satellite &amp; CubeSat</a></li>
+          <li><a href="#applications">Smart applications</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Platforms</h4>
+        <ul>
+          <li><a href="https://ismart.work" target="_blank" rel="noopener">iSmart Work</a></li>
+          <li><a href="https://ismart.design" target="_blank" rel="noopener">iSmart Design</a></li>
+          <li><a href="https://iautomation.tech" target="_blank" rel="noopener">iAutomation</a></li>
+          <li><a href="https://fccc.shop" target="_blank" rel="noopener">FCCC Shop</a></li>
+          <li><a href="https://ismart.courses" target="_blank" rel="noopener">iSmart Courses</a></li>
+          <li><a href="https://idigital.digital" target="_blank" rel="noopener">iDigital</a></li>
+          <li><a href="https://xadar.org" target="_blank" rel="noopener">XADAR</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Trust &amp; contact</h4>
+        <ul>
+          <li>#12, Down Town, 1, 3933 Way, A2392,<br>Al Khuwayr South, Muscat, Oman</li>
+          <li><a href="tel:+96879128777">+968 7912 8777</a> · <a href="https://wa.me/96879128777" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:support@iSmartGCC.com">support@iSmartGCC.com</a></li>
+          <li><a href="mailto:borhani@iSmartGCC.com">borhani@iSmartGCC.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">
+      <span>&copy; 2026 Smart Tech Services SPC · Business Reg: 1568459 · DUNS: 85-040-3286 · VATIN: OM1100499818</span>
+      <span>Muscat, Sultanate of Oman · ismartgcc.com</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s,c){return (c||document).querySelector(s)};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+
+  /* Mobile nav */
+  var burger=$('#burger'), nav=$('#mainNav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+
+  /* Dropdowns */
+  $$('.drop>button').forEach(function(btn){
+    btn.addEventListener('click',function(e){
+      e.stopPropagation();
+      var d=btn.parentElement, was=d.classList.contains('open');
+      $$('.drop').forEach(function(x){x.classList.remove('open')});
+      if(!was)d.classList.add('open');
+    });
+  });
+  document.addEventListener('click',function(){$$('.drop').forEach(function(x){x.classList.remove('open')})});
+
+  /* Toast */
+  var toast=$('#toast'), toastT;
+  function showToast(msg){toast.textContent=msg;toast.classList.add('show');clearTimeout(toastT);toastT=setTimeout(function(){toast.classList.remove('show')},2400)}
+
+  /* Enquiry basket (localStorage) */
+  var KEY='ismart_enquiry_basket';
+  function getBasket(){try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return[]}}
+  function setBasket(b){localStorage.setItem(KEY,JSON.stringify(b));renderBasket()}
+  function renderBasket(){
+    var b=getBasket(), box=$('#basketItems');
+    $('#basketCount').textContent=b.length;
+    if(!b.length){box.innerHTML='<p class="empty">Your enquiry list is empty.<br>Add parts from “Featured sourcing references”.</p>';return}
+    box.innerHTML='';
+    b.forEach(function(item,i){
+      var row=document.createElement('div');row.className='item';
+      var span=document.createElement('span');span.textContent=item;
+      var rm=document.createElement('button');rm.type='button';rm.textContent='Remove';
+      rm.addEventListener('click',function(){var bb=getBasket();bb.splice(i,1);setBasket(bb)});
+      row.appendChild(span);row.appendChild(rm);box.appendChild(row);
+    });
+  }
+  $$('.add-basket').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=getBasket();b.push(btn.getAttribute('data-part'));setBasket(b);
+      showToast('Added to enquiry basket ('+b.length+')');
+    });
+  });
+  var drawer=$('#basketDrawer');
+  $('#basketBtn').addEventListener('click',function(){drawer.classList.add('open');renderBasket()});
+  $('#basketClose').addEventListener('click',function(){drawer.classList.remove('open')});
+  $('#basketClear').addEventListener('click',function(){setBasket([]);showToast('Enquiry list cleared')});
+  function basketText(){
+    var b=getBasket();
+    return 'Hello iSmart, please quote the following items:%0A%0A'+encodeURIComponent(b.map(function(x,i){return (i+1)+'. '+x}).join('\n'))+'%0A%0AName / Company:%0ADelivery location:%0A';
+  }
+  $('#basketWhats').addEventListener('click',function(){
+    var b=getBasket();if(!b.length){showToast('Add at least one item first');return}
+    window.open('https://wa.me/96879128777?text='+basketText(),'_blank','noopener');
+  });
+  $('#basketEmail').addEventListener('click',function(){
+    var b=getBasket();if(!b.length){showToast('Add at least one item first');return}
+    location.href='mailto:support@iSmartGCC.com?subject='+encodeURIComponent('Quotation request — '+b.length+' item(s)')+'&body='+basketText();
+  });
+  renderBasket();
+
+  /* Category filter */
+  var catSearch=$('#catSearch'), catGroup=$('#catGroup'), cats=$$('#catGrid .cat');
+  function filterCats(){
+    var q=catSearch.value.toLowerCase(), g=catGroup.value, n=0;
+    cats.forEach(function(c){
+      var ok=(!g||c.getAttribute('data-group')===g)&&(!q||(c.textContent+' '+c.getAttribute('data-search')).toLowerCase().indexOf(q)>-1);
+      c.style.display=ok?'':'none';if(ok)n++;
+    });
+    $('#catCount').textContent=n+' categor'+(n===1?'y':'ies')+' shown';
+  }
+  catSearch.addEventListener('input',filterCats);
+  catGroup.addEventListener('change',filterCats);
+
+  /* Site search over sections & cards */
+  var searchables=[];
+  $$('section[id], .card').forEach(function(el){
+    var t=(el.textContent||'').replace(/\s+/g,' ').trim();
+    if(t)searchables.push({el:el,text:t.toLowerCase(),title:(el.querySelector('h2,h3,b')||{}).textContent||'Result'});
+  });
+  var overlay=$('#searchOverlay'), sInput=$('#searchInput'), sRes=$('#searchResults');
+  function openSearch(){overlay.style.display='block';sInput.value='';sRes.innerHTML='';setTimeout(function(){sInput.focus()},30)}
+  function closeSearch(){overlay.style.display='none'}
+  $('#searchBtn').addEventListener('click',openSearch);
+  $('#searchClose').addEventListener('click',closeSearch);
+  overlay.addEventListener('click',function(e){if(e.target===overlay)closeSearch()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeSearch();drawer.classList.remove('open')}});
+  sInput.addEventListener('input',function(){
+    var q=sInput.value.toLowerCase().trim();sRes.innerHTML='';
+    if(q.length<2)return;
+    var hits=searchables.filter(function(s){return s.text.indexOf(q)>-1}).slice(0,12);
+    if(!hits.length){sRes.innerHTML='<p class="empty">No matches found.</p>';return}
+    hits.forEach(function(h){
+      var a=document.createElement('a');a.href='#';
+      var anchor=h.el.id?('#'+h.el.id):(h.el.closest('section[id]')?('#'+h.el.closest('section[id]').id):'#top');
+      a.innerHTML='<b>'+h.title.trim().slice(0,70)+'</b><small>'+h.text.slice(0,120)+'&hellip;</small>';
+      a.addEventListener('click',function(e){e.preventDefault();closeSearch();location.hash=anchor});
+      sRes.appendChild(a);
+    });
+  });
+
+  /* Contact form -> mailto / WhatsApp */
+  $('#enqForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var channel=e.submitter&&e.submitter.getAttribute('data-channel')||'email';
+    var name=$('#fName').value.trim(), email=$('#fEmail').value.trim(),
+        topic=$('#fTopic').value, msg=$('#fMsg').value.trim();
+    var basket=getBasket();
+    var body='Name / Company: '+name+'\nEmail: '+email+'\nTopic: '+topic+'\n\nMessage:\n'+msg+
+      (basket.length?('\n\nEnquiry basket items:\n'+basket.map(function(x,i){return (i+1)+'. '+x}).join('\n')):'');
+    if(channel==='whatsapp'){
+      window.open('https://wa.me/96879128777?text='+encodeURIComponent(body),'_blank','noopener');
+    }else{
+      location.href='mailto:support@iSmartGCC.com?subject='+encodeURIComponent('Website enquiry — '+topic)+'&body='+encodeURIComponent(body);
+    }
+    showToast('Opening your enquiry in '+(channel==='whatsapp'?'WhatsApp':'your email app')+'…');
+  });
+})();
+</script>
 </body>
 </html>
